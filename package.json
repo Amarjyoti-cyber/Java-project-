@@ -1,0 +1,11 @@
+{
+  "name": "unifind-java-swing",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node dev-launcher.js",
+    "build": "npm --prefix frontend run build",
+    "build-java": "node dev-launcher.js --build-java-only"
+  }
+}
